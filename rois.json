@@ -1,0 +1,27 @@
+{
+  "annotation_type": "manual_axis_aligned_boxes",
+  "coordinate_convention": "x,y,width,height in original left-image pixels; half-open bounds",
+  "selection": "one visually selected vehicle per frame; boxes are exploratory, not instance masks; no automatic detector",
+  "regions": [
+    {"id": "car_00", "frame": "000000_10", "xywh": [172,180,210,140], "note": "left parked dark vehicle; background around box boundary"},
+    {"id": "car_01", "frame": "000001_10", "xywh": [50,192,195,105], "note": "left parked vehicle near image border"},
+    {"id": "van_02", "frame": "000002_10", "xywh": [285,155,140,115], "note": "white van; relatively uniform body surface"},
+    {"id": "van_03", "frame": "000003_10", "xywh": [825,150,140,90], "note": "side-facing white van with nearby poles and cyclist"},
+    {"id": "van_04", "frame": "000004_10", "xywh": [580,126,110,140], "note": "white van ahead; large rear panel"},
+    {"id": "van_05", "frame": "000005_10", "xywh": [568,142,90,105], "note": "white van ahead, more distant"},
+    {"id": "van_06", "frame": "000006_10", "xywh": [548,146,80,90], "note": "white van ahead; small target"},
+    {"id": "car_07", "frame": "000007_10", "xywh": [350,180,120,80], "note": "dark approaching vehicle"},
+    {"id": "car_08", "frame": "000008_10", "xywh": [315,177,115,92], "note": "dark approaching vehicle near junction"},
+    {"id": "car_09", "frame": "000009_10", "xywh": [405,160,160,78], "note": "light vehicle crossing junction"},
+    {"id": "car_10", "frame": "000010_10", "xywh": [720,160,170,85], "note": "crossing SUV with side-facing surface"},
+    {"id": "car_11", "frame": "000011_10", "xywh": [175,176,185,100], "note": "dark crossing vehicle"},
+    {"id": "car_12", "frame": "000012_10", "xywh": [155,210,220,110], "note": "light vehicle partly occluded by road sign"},
+    {"id": "car_13", "frame": "000013_10", "xywh": [155,180,175,85], "note": "dark crossing vehicle left of junction"},
+    {"id": "car_14", "frame": "000014_10", "xywh": [250,165,150,85], "note": "small light vehicle near road sign"},
+    {"id": "van_15", "frame": "000015_10", "xywh": [590,155,110,80], "note": "white van crossing junction"},
+    {"id": "van_16", "frame": "000016_10", "xywh": [380,165,135,85], "note": "white van crossing junction, slanted surface"},
+    {"id": "van_17", "frame": "000017_10", "xywh": [0,170,245,130], "note": "white van truncated by left image border"},
+    {"id": "car_18", "frame": "000018_10", "xywh": [790,175,340,180], "note": "near dark vehicle, oblique view and road background"},
+    {"id": "car_19", "frame": "000019_10", "xywh": [750,175,190,125], "note": "dark vehicle ahead, smaller rear view"}
+  ]
+}

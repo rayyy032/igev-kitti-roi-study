@@ -1,0 +1,152 @@
+{
+  "label": "脚本口径 Bad-3",
+  "absolute_threshold_px": 3,
+  "relative_threshold": null,
+  "mask": "0 < ground-truth disparity < 192; do not remove predicted nonpositive values",
+  "epe_image_mean_px": 1.0955383241176606,
+  "bad3_pooled_pixels_percent": 4.92049517925178,
+  "frames": 20,
+  "per_frame": [
+    {
+      "frame": "000000_10",
+      "valid_gt_pixels": 88975,
+      "epe_px": 1.0643564462661743,
+      "bad3_count": 5013,
+      "bad3_percent": 5.634166900814836
+    },
+    {
+      "frame": "000001_10",
+      "valid_gt_pixels": 107175,
+      "epe_px": 0.9888330101966858,
+      "bad3_count": 4170,
+      "bad3_percent": 3.8908327501749476
+    },
+    {
+      "frame": "000002_10",
+      "valid_gt_pixels": 100480,
+      "epe_px": 1.1265699863433838,
+      "bad3_count": 5001,
+      "bad3_percent": 4.977109872611464
+    },
+    {
+      "frame": "000003_10",
+      "valid_gt_pixels": 94608,
+      "epe_px": 1.4896941184997559,
+      "bad3_count": 6860,
+      "bad3_percent": 7.250972433620835
+    },
+    {
+      "frame": "000004_10",
+      "valid_gt_pixels": 97007,
+      "epe_px": 1.2342482805252075,
+      "bad3_count": 7406,
+      "bad3_percent": 7.634500603049264
+    },
+    {
+      "frame": "000005_10",
+      "valid_gt_pixels": 92921,
+      "epe_px": 1.0068548917770386,
+      "bad3_count": 4887,
+      "bad3_percent": 5.259306292441967
+    },
+    {
+      "frame": "000006_10",
+      "valid_gt_pixels": 111326,
+      "epe_px": 2.2846758365631104,
+      "bad3_count": 15338,
+      "bad3_percent": 13.777554210157556
+    },
+    {
+      "frame": "000007_10",
+      "valid_gt_pixels": 109354,
+      "epe_px": 0.7980501651763916,
+      "bad3_count": 3603,
+      "bad3_percent": 3.2948040309453703
+    },
+    {
+      "frame": "000008_10",
+      "valid_gt_pixels": 101836,
+      "epe_px": 0.7739980816841125,
+      "bad3_count": 2343,
+      "bad3_percent": 2.3007580816214306
+    },
+    {
+      "frame": "000009_10",
+      "valid_gt_pixels": 95997,
+      "epe_px": 0.8164466619491577,
+      "bad3_count": 2193,
+      "bad3_percent": 2.2844463889496547
+    },
+    {
+      "frame": "000010_10",
+      "valid_gt_pixels": 111664,
+      "epe_px": 0.8179895877838135,
+      "bad3_count": 2126,
+      "bad3_percent": 1.9039260639060036
+    },
+    {
+      "frame": "000011_10",
+      "valid_gt_pixels": 61974,
+      "epe_px": 0.9063552618026733,
+      "bad3_count": 1838,
+      "bad3_percent": 2.965759834769419
+    },
+    {
+      "frame": "000012_10",
+      "valid_gt_pixels": 77658,
+      "epe_px": 1.0881961584091187,
+      "bad3_count": 3376,
+      "bad3_percent": 4.3472662185479924
+    },
+    {
+      "frame": "000013_10",
+      "valid_gt_pixels": 88640,
+      "epe_px": 0.7717564702033997,
+      "bad3_count": 3171,
+      "bad3_percent": 3.5773916967509027
+    },
+    {
+      "frame": "000014_10",
+      "valid_gt_pixels": 95208,
+      "epe_px": 0.7011123299598694,
+      "bad3_count": 2482,
+      "bad3_percent": 2.606923787916982
+    },
+    {
+      "frame": "000015_10",
+      "valid_gt_pixels": 91512,
+      "epe_px": 0.6680599451065063,
+      "bad3_count": 1777,
+      "bad3_percent": 1.9418218375732144
+    },
+    {
+      "frame": "000016_10",
+      "valid_gt_pixels": 85008,
+      "epe_px": 0.631607174873352,
+      "bad3_count": 1364,
+      "bad3_percent": 1.6045548654244308
+    },
+    {
+      "frame": "000017_10",
+      "valid_gt_pixels": 76342,
+      "epe_px": 0.9195125102996826,
+      "bad3_count": 2377,
+      "bad3_percent": 3.1136202876529304
+    },
+    {
+      "frame": "000018_10",
+      "valid_gt_pixels": 97904,
+      "epe_px": 2.1058595180511475,
+      "bad3_count": 10075,
+      "bad3_percent": 10.290692923680341
+    },
+    {
+      "frame": "000019_10",
+      "valid_gt_pixels": 93165,
+      "epe_px": 1.7165900468826294,
+      "bad3_count": 7044,
+      "bad3_percent": 7.560779262598616
+    }
+  ],
+  "note": "Subset sanity check only. Not official D1-all, not a paper-number comparison or object-depth error."
+}

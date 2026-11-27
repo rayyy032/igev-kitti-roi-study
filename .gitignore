@@ -1,0 +1,13 @@
+data/
+checkpoints/
+third_party/
+.packages/
+.igev-packages/
+.venv/
+__pycache__/
+**/.mplconfig/
+artifacts/input_previews/
+*.pth
+*.pt
+*.zip
+*.html.download

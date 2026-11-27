@@ -1,0 +1,54 @@
+{
+  "status": "running",
+  "baseline": "IGEV-Stereo CVPR 2023",
+  "upstream_commit": "4a3d937aab788b3ff3ed49b7b5c81340ab46a5eb",
+  "upstream_clean": true,
+  "checkpoint_name": "sceneflow.pth",
+  "checkpoint_sha256": "ce482e600c5c08f647b2728553bec73e212ed965be43f7ec41ac6cfd2b11916d",
+  "training": false,
+  "valid_iters": 32,
+  "device": "cpu",
+  "python": "3.13.3",
+  "torch": "2.9.1+cpu",
+  "torch_cuda": null,
+  "cuda_available": false,
+  "gpu": null,
+  "cpu_identifier": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "threads": 8,
+  "precision": "float32, mixed_precision=False",
+  "started_china": "2026-11-27T14:52:09+08:00",
+  "sample_count": 5,
+  "resized": false,
+  "adapters": [
+    "DEVICE set explicitly without modifying upstream files",
+    "checkpoint torch.load uses map_location for selected device",
+    "Windows glob paths normalized to POSIX separators for upstream sample naming",
+    "skip ImageNet initialization; strict complete SceneFlow state_dict loaded instead"
+  ],
+  "upstream_demo_flags": [
+    "--save_numpy",
+    "--valid_iters",
+    "32"
+  ],
+  "statement": "完成基线推理流程搭建，未与论文数值做对比",
+  "package_versions": {
+    "torch": "2.9.1",
+    "torchvision": "0.24.1",
+    "timm": "0.5.4",
+    "numpy": "2.2.6",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.3",
+    "Pillow": "11.2.1",
+    "tqdm": "4.67.1"
+  }
+}
+Found 5 images. Saving files to D:\work1113\sc\igev-kitti-roi-study\artifacts\stage_a/
+  0%|          | 0/5 [00:00<?, ?it/s]D:\work1113\sc\third_party\IGEV\IGEV-Stereo\core\igev_stereo.py:156: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast(enabled=self.args.mixed_precision, dtype=getattr(torch, self.args.precision_dtype, torch.float16)):
+D:\work1113\sc\third_party\IGEV\IGEV-Stereo\core\igev_stereo.py:202: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast(enabled=self.args.mixed_precision, dtype=getattr(torch, self.args.precision_dtype, torch.float16)):
+D:\work1113\sc\third_party\IGEV\IGEV-Stereo\core\update.py:107: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+D:\work1113\sc\third_party\IGEV\IGEV-Stereo\core\igev_stereo.py:142: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast(enabled=self.args.mixed_precision, dtype=getattr(torch, self.args.precision_dtype, torch.float16)):
+ 20%|##        | 1/5 [00:15<01:03, 15.91s/it] 40%|####      | 2/5 [00:33<00:50, 16.73s/it] 60%|######    | 3/5 [00:51<00:34, 17.35s/it] 80%|########  | 4/5 [01:09<00:17, 17.67s/it]100%|##########| 5/5 [01:27<00:00, 17.70s/it]100%|##########| 5/5 [01:27<00:00, 17.44s/it]

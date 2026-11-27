@@ -1,0 +1,7 @@
+{
+  "physical_gpu_name_driver_memory_MiB": "NVIDIA RTX 500 Ada Generation Laptop GPU, 556.35, 4094",
+  "actual_inference_device": "cpu",
+  "cpu_identifier": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "logical_processors": 22,
+  "os": "Windows-10-10.0.19044-SP0"
+}

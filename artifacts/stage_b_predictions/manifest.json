@@ -1,0 +1,309 @@
+{
+  "status": "complete",
+  "baseline": "IGEV-Stereo CVPR 2023",
+  "upstream_commit": "4a3d937aab788b3ff3ed49b7b5c81340ab46a5eb",
+  "upstream_clean": true,
+  "generated_bytecode_files_ignored": 8,
+  "checkpoint_name": "sceneflow.pth",
+  "checkpoint_sha256": "ce482e600c5c08f647b2728553bec73e212ed965be43f7ec41ac6cfd2b11916d",
+  "training": false,
+  "valid_iters": 32,
+  "device": "cpu",
+  "python": "3.13.3",
+  "torch": "2.9.1+cpu",
+  "torch_cuda": null,
+  "cuda_available": false,
+  "gpu": null,
+  "cpu_identifier": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "threads": 8,
+  "precision": "float32, mixed_precision=False",
+  "started_china": "2026-11-27T14:56:28+08:00",
+  "sample_count": 20,
+  "resized": false,
+  "adapters": [
+    "DEVICE set explicitly without modifying upstream files",
+    "checkpoint torch.load uses map_location for selected device",
+    "Windows glob paths normalized to POSIX separators for upstream sample naming",
+    "skip ImageNet initialization; strict complete SceneFlow state_dict loaded instead"
+  ],
+  "upstream_demo_flags": [
+    "--save_numpy",
+    "--valid_iters",
+    "32"
+  ],
+  "statement": "完成基线推理流程搭建，未与论文数值做对比",
+  "package_versions": {
+    "torch": "2.9.1",
+    "torchvision": "0.24.1",
+    "timm": "0.5.4",
+    "numpy": "2.2.6",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.3",
+    "Pillow": "11.2.1",
+    "tqdm": "4.67.1"
+  },
+  "outputs": [
+    {
+      "id": "000000_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": 0.06382189691066742,
+      "max_px": 107.18572235107422,
+      "npy_sha256": "3114637997f2580fc04f92243df325138c63c9c25418a32883d6c3b202fef70b",
+      "png_sha256": "487dcbb61f348909f34efd052c85bed3cbf3f7cb52d0634c0d92bda32b335a4c"
+    },
+    {
+      "id": "000001_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": -3.3880717754364014,
+      "max_px": 78.56875610351562,
+      "npy_sha256": "9862c92bbbed390e62a333e881ac221e840ec375cf374fd3b175b7174e7e1dc2",
+      "png_sha256": "3a63faece8c48688250143320e894f7cb6d760cc7364fd6fa5c1d841db379c5b"
+    },
+    {
+      "id": "000002_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": 0.9505442380905151,
+      "max_px": 74.42849731445312,
+      "npy_sha256": "fd9a20e039d61d77928aaaa8f9329b4c1c93f777b50ae51021c3464411461cea",
+      "png_sha256": "08d53ba93f78443ed97a76271ab616ce742ce979ad86d3d6b8d62f52707c507f"
+    },
+    {
+      "id": "000003_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": 2.752744674682617,
+      "max_px": 80.955810546875,
+      "npy_sha256": "1523c59141d259eddba6c2e3e3f133f4d9da6e14d81494cf827226fda06c6836",
+      "png_sha256": "f06e0d9787a9bf5f9afe3a5b0ec46398570ab2dfce0cbe845e508e8a14cdc618"
+    },
+    {
+      "id": "000004_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": -0.6361799240112305,
+      "max_px": 94.6356430053711,
+      "npy_sha256": "3ec7631c1707dbdba043b735efc878ea6c3b2446d4ac29dc7e269502360fd955",
+      "png_sha256": "34b2f8d6a9ab5513e7bcf4b096efd9362e1f972dcaf8e6ea98264d3ffd65f418"
+    },
+    {
+      "id": "000005_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": 0.8487395644187927,
+      "max_px": 102.13581085205078,
+      "npy_sha256": "651f36b134c325e7daa4ac88075e61dd0e1bad702c6e505a2d58d836241b8d9a",
+      "png_sha256": "77e2cc64a8255a3fb4a038ef6acd59bbcee6954358314a91fb8088b0f52fdc47"
+    },
+    {
+      "id": "000006_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": 0.8804754018783569,
+      "max_px": 113.37547302246094,
+      "npy_sha256": "5a5be2ae2954eee159e60d172c6ae8c9ac3d6ebafdbac7ecd03746ac08178d09",
+      "png_sha256": "3faa000e956496f77573e3d5c29fa9a0dc20aca13a44128f706491f641351deb"
+    },
+    {
+      "id": "000007_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": 0.34301748871803284,
+      "max_px": 69.61260986328125,
+      "npy_sha256": "1101e56e75534777c9e391fa091ae27b27906130b2d6f43731f61226df9c457f",
+      "png_sha256": "dade950094b0f44db843298f78f03c83e4478de8b36733327e950341befccef7"
+    },
+    {
+      "id": "000008_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": 1.6056569814682007,
+      "max_px": 110.98568725585938,
+      "npy_sha256": "8dac17b5fcdc44f1d33a7a819fdc23f7f77ccb28afbfc42f1f846d94244e05f4",
+      "png_sha256": "ff7f51338e4e2aada7226e0e8f464af5939e1509cd2e71f5df70f31b4cb08192"
+    },
+    {
+      "id": "000009_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": -6.999029159545898,
+      "max_px": 89.17254638671875,
+      "npy_sha256": "2f21ce559edc262bb16aa6236ee0682d95fa233e6f779d82dec5904fe2f3daa1",
+      "png_sha256": "e727469375e1bea8442a15a3725935627ca0126d10136c8e0c8a2a241e94474d"
+    },
+    {
+      "id": "000010_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": 1.2457337379455566,
+      "max_px": 71.79046630859375,
+      "npy_sha256": "3e4279aabb6c198660fcb3ae43dcc5cefedc2c183ff5c503ed5426789120368e",
+      "png_sha256": "a38e33764001861ec13798bae693054ef229b82af7cc17e9d5438836dde04cfe"
+    },
+    {
+      "id": "000011_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": 0.1428609937429428,
+      "max_px": 69.39741516113281,
+      "npy_sha256": "8bfb7c2d6e424293b2a17c6aa169aaaac9e70ff55e07287add5094fd6c170094",
+      "png_sha256": "aa18feb07c5ba8de16733e2a97f314f0952e1e1fb72cebf5b486afbea5b1ec4d"
+    },
+    {
+      "id": "000012_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": 0.8528131246566772,
+      "max_px": 68.283935546875,
+      "npy_sha256": "836c77868a83e9d20233a3ecb015f29bb6ec57c4b9856ca08f6b7f3c2f612c2a",
+      "png_sha256": "6defb4be4ce2741b545d85b9d89640388fa544dbec56324402ee6b5708221a0a"
+    },
+    {
+      "id": "000013_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": 0.2643055319786072,
+      "max_px": 118.57156372070312,
+      "npy_sha256": "59ed7fea0e0f5501b508292ce773656c52d6da4230cd34c14f29cad0d819c808",
+      "png_sha256": "76df5eee35b814cab6f8cbe5445062e6da5c2599a2f6c24330cd05cbc786111e"
+    },
+    {
+      "id": "000014_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": -0.01642782986164093,
+      "max_px": 80.42096710205078,
+      "npy_sha256": "3d70bb39deda3eaa08370b31aa647929840dfc31176a102d4f6adffaff902e62",
+      "png_sha256": "b6881d645a4e4d6d51f1231916c12d00afb18795ce12c4a90d38110646e6175f"
+    },
+    {
+      "id": "000015_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": 0.07005079090595245,
+      "max_px": 69.30372619628906,
+      "npy_sha256": "b0466824371aa14f0b7441ef602c09fd9ec2abfbcbc5eec2d9b6bfbcff5bd78d",
+      "png_sha256": "7e9c6569be527cbb2d35efb0ba8bb2c5a027ba8f73bb7337818a7cbfa6d5637c"
+    },
+    {
+      "id": "000016_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": 0.1283947229385376,
+      "max_px": 66.21363067626953,
+      "npy_sha256": "e41afad141375e4c02050c15b1e788822a85c0a0068e19549c5ac30afa512709",
+      "png_sha256": "8246ec97156026fff0c18d34b0ec7bbf4f7ece125d33a4af1a182a990e8254bb"
+    },
+    {
+      "id": "000017_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": -0.3174786865711212,
+      "max_px": 66.2509994506836,
+      "npy_sha256": "9f90acf5b6ebf04bb71dd746611a14da9c8eb254a7811178e5755b08fcc801de",
+      "png_sha256": "9250bb8b50ed8f7b63380589905c01f785959a0216cf8b3e905cada89dd5e93f"
+    },
+    {
+      "id": "000018_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": -1.0792007446289062,
+      "max_px": 76.51013946533203,
+      "npy_sha256": "f64393e7fa707394b930749f143eb26031be4ed215420f0a7780d48bec5dd0b7",
+      "png_sha256": "4bf3092cf154e892a7e8a76f349894e1f14d2f0ed0e0ec4956e61b2f5e7cae88"
+    },
+    {
+      "id": "000019_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": -8.727468490600586,
+      "max_px": 75.08331298828125,
+      "npy_sha256": "a17d4b51fc4350ed4cb52852877b4f9c2c39e95fe50311882f5fd900f3d01c33",
+      "png_sha256": "2d42c7b43b5644c6a5f2e3ca01d0ddc3f5e30ee0f3a275c171a0a630d9b30209"
+    }
+  ],
+  "strict_checkpoint_load": true,
+  "wall_seconds_including_model_setup_and_io": 384.7242000999977
+}

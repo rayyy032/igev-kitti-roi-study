@@ -1,0 +1,113 @@
+{
+  "status": "complete",
+  "baseline": "IGEV-Stereo CVPR 2023",
+  "upstream_commit": "4a3d937aab788b3ff3ed49b7b5c81340ab46a5eb",
+  "upstream_clean": true,
+  "checkpoint_name": "sceneflow.pth",
+  "checkpoint_sha256": "ce482e600c5c08f647b2728553bec73e212ed965be43f7ec41ac6cfd2b11916d",
+  "training": false,
+  "valid_iters": 32,
+  "device": "cpu",
+  "python": "3.13.3",
+  "torch": "2.9.1+cpu",
+  "torch_cuda": null,
+  "cuda_available": false,
+  "gpu": null,
+  "cpu_identifier": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "threads": 8,
+  "precision": "float32, mixed_precision=False",
+  "started_china": "2026-11-27T14:52:09+08:00",
+  "sample_count": 5,
+  "resized": false,
+  "adapters": [
+    "DEVICE set explicitly without modifying upstream files",
+    "checkpoint torch.load uses map_location for selected device",
+    "Windows glob paths normalized to POSIX separators for upstream sample naming",
+    "skip ImageNet initialization; strict complete SceneFlow state_dict loaded instead"
+  ],
+  "upstream_demo_flags": [
+    "--save_numpy",
+    "--valid_iters",
+    "32"
+  ],
+  "statement": "完成基线推理流程搭建，未与论文数值做对比",
+  "package_versions": {
+    "torch": "2.9.1",
+    "torchvision": "0.24.1",
+    "timm": "0.5.4",
+    "numpy": "2.2.6",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.3",
+    "Pillow": "11.2.1",
+    "tqdm": "4.67.1"
+  },
+  "outputs": [
+    {
+      "id": "000000_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": 0.06355753540992737,
+      "max_px": 107.18614959716797,
+      "npy_sha256": "d2b9455c4b735446b837d39aa514d5b5165ab691e664d09bd638c79476c093f9",
+      "png_sha256": "6d6d9d8627dfe287ea65b9406f8529468435f6a79589e26f1c88bed32a6a18d8"
+    },
+    {
+      "id": "000001_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": -3.388118267059326,
+      "max_px": 78.56874084472656,
+      "npy_sha256": "4250da67bc513c891fde3f578b51586cbc81dd1ec94d76e9b9e0be602dcc800e",
+      "png_sha256": "92165d7ce27995c284435b101cb5c40b85a6efbf344b1ba132966a928d3df6dc"
+    },
+    {
+      "id": "000002_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": 0.9505417943000793,
+      "max_px": 74.42850494384766,
+      "npy_sha256": "71e161da4d06a994fe5a581e0bafcde1a0fe02f542c6d0ffa130f54410f72b43",
+      "png_sha256": "ab152ae155cb7e887af440a8834cdc7a3412ef6ae2329f8e1013e467abf92695"
+    },
+    {
+      "id": "000003_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": 2.752617120742798,
+      "max_px": 80.95578002929688,
+      "npy_sha256": "158175442802f07ffbcf8a7d7329b72e786c20a4f2e1f37dfacbd8a85c034f28",
+      "png_sha256": "aa39e8b5661caf02fd37cbaabdcbdbae98ac46dc87b281780b8181d248d2f699"
+    },
+    {
+      "id": "000004_10",
+      "shape": [
+        375,
+        1242
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min_px": -0.6363570094108582,
+      "max_px": 94.63563537597656,
+      "npy_sha256": "10fcc90077f0d97b082e17cdc40a3da6c2b8af37ca65ad9b79bef687ff04d1a8",
+      "png_sha256": "2efeac8ce14d123e9d08d937827c34e63606b26942f83d577a7757507aeca581"
+    }
+  ],
+  "strict_checkpoint_load": true,
+  "wall_seconds_including_model_setup_and_io": 90.16431100000045
+}

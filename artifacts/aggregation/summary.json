@@ -1,0 +1,34 @@
+{
+  "baseline": "IGEV-Stereo CVPR 2023",
+  "checkpoint_sha256": "ce482e600c5c08f647b2728553bec73e212ed965be43f7ec41ac6cfd2b11916d",
+  "valid_iters": 32,
+  "manual_regions": 20,
+  "prediction_frames": 20,
+  "empty_regions_by_rule": {
+    "A": 0,
+    "B": 0,
+    "C": 0
+  },
+  "median_of_ABC_range_px": 0.8427610397338867,
+  "max_ABC_range_px": 7.453187942504883,
+  "regions_C_median_changed_from_B": 20,
+  "case_selection": "top 3 median disagreement + top 2 C removal rate; deduplicated then filled in annotation order",
+  "case_region_ids": [
+    "car_18",
+    "car_19",
+    "car_08",
+    "car_09",
+    "van_15"
+  ],
+  "rules": {
+    "A": "median of all finite positive disparities in full manual ROI",
+    "B": "median in centered floor(0.8W) x floor(0.8H) ROI, min 1 pixel per axis",
+    "C": "B values within <=2.5 raw MAD from B median, recompute median; MAD=0 returns B"
+  },
+  "MAD_scaling": "raw median absolute deviation; no 1.4826 normal-consistency scaling",
+  "retention_denominator": "original full ROI pixel count, including invalid pixels; valid-only retention also reported",
+  "depth_conversion": false,
+  "object_ground_truth": false,
+  "statement": "固定模型与权重，仅在人工目标区域内比较三种聚合规则对异常视差的鲁棒性",
+  "limitation": "Distribution changes and reduced spread do not prove improved depth accuracy or correct target selection."
+}

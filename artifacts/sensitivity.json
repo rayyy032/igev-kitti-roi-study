@@ -1,0 +1,22 @@
+[
+  {
+    "true_disparity_px": 4,
+    "underestimated_disparity_px": 3.5,
+    "relative_depth_overestimate_percent": 14.285714285714286
+  },
+  {
+    "true_disparity_px": 8,
+    "underestimated_disparity_px": 7.5,
+    "relative_depth_overestimate_percent": 6.666666666666667
+  },
+  {
+    "true_disparity_px": 16,
+    "underestimated_disparity_px": 15.5,
+    "relative_depth_overestimate_percent": 3.225806451612903
+  },
+  {
+    "true_disparity_px": 32,
+    "underestimated_disparity_px": 31.5,
+    "relative_depth_overestimate_percent": 1.5873015873015872
+  }
+]

@@ -1,0 +1,74 @@
+{
+  "dataset": "KITTI Stereo 2015",
+  "split": "training",
+  "selection": "first N sorted *_10.png",
+  "count": 5,
+  "resized": false,
+  "samples": [
+    {
+      "id": "000000_10",
+      "width": 1242,
+      "height": 375,
+      "left": "000000_10/im0.png",
+      "right": "000000_10/im1.png",
+      "ground_truth": "000000_10/disp_occ_0.png",
+      "sha256": {
+        "im0.png": "569d7ca5556f18dfa589ffd9e26d9c835ca73d5994d9ba0fa6d2fd2b6016529f",
+        "im1.png": "e4cc806e04a17c146c0aa0435f543bc13e6c9f6d6f1fa57d969429a37bc27a35",
+        "disp_occ_0.png": "ffbaaa1050ca20e15f979757e534f5f672ae60688bc5efc9df0186ebebf10971"
+      }
+    },
+    {
+      "id": "000001_10",
+      "width": 1242,
+      "height": 375,
+      "left": "000001_10/im0.png",
+      "right": "000001_10/im1.png",
+      "ground_truth": "000001_10/disp_occ_0.png",
+      "sha256": {
+        "im0.png": "fd56210ed43a60e584fa365d20cc05333b32db177c97e6473e7f289df8c37eba",
+        "im1.png": "04a1d8693d9239a9934b397d81055cb6306573aeb72d07a36985c2e7cc794d71",
+        "disp_occ_0.png": "872b4ef4650ca8e06ea3fbee20202948a6379a2d260b232258d442a9886f65e1"
+      }
+    },
+    {
+      "id": "000002_10",
+      "width": 1242,
+      "height": 375,
+      "left": "000002_10/im0.png",
+      "right": "000002_10/im1.png",
+      "ground_truth": "000002_10/disp_occ_0.png",
+      "sha256": {
+        "im0.png": "451071bda79b2f060fd94bfe1dbbe801e3fe5f109d71d17ec7cdbdd1e66009c7",
+        "im1.png": "7e7fadaeb1e8f7e4687de05cadc7ef23cae417065f7682ad3865ed20df0a3043",
+        "disp_occ_0.png": "28611f0eec5622812789f295a743d9a3a93c6044750beb4c921687556901e7fa"
+      }
+    },
+    {
+      "id": "000003_10",
+      "width": 1242,
+      "height": 375,
+      "left": "000003_10/im0.png",
+      "right": "000003_10/im1.png",
+      "ground_truth": "000003_10/disp_occ_0.png",
+      "sha256": {
+        "im0.png": "ea4cad951adbb9eb21bca242fc6327818a30158c5db687a21552d38c3ef64432",
+        "im1.png": "d5ff9941a930e5e1c855648c053b12edf81019e3959bceb06d220eaf0a615a05",
+        "disp_occ_0.png": "83875f8846611eaf806c583fbc5e947b8861c7bf91be3fec69a1344f2c0641c2"
+      }
+    },
+    {
+      "id": "000004_10",
+      "width": 1242,
+      "height": 375,
+      "left": "000004_10/im0.png",
+      "right": "000004_10/im1.png",
+      "ground_truth": "000004_10/disp_occ_0.png",
+      "sha256": {
+        "im0.png": "ae49b914c22f2c8850e2468cd03c2d5e93d9176d3f90a6150254b18e673337dc",
+        "im1.png": "2fb9503d6d19166b3169d2580b14df50ba880e2df5855b6eb95be9e4102e4b1e",
+        "disp_occ_0.png": "188e359f6141f4b0d35d2abb4e5c228cca3ebb7ca021fcfe28c7d289b043ef0a"
+      }
+    }
+  ]
+}
