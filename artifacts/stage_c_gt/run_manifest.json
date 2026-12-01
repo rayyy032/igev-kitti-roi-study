@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "date_china": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "source_commit": "ed16ae0c1bfc4ac850b6728e7f0b62c33b8c9bb1",
+  "evaluator_sha256": "a6f4b1684b5c8d83e0ced89b53c6c01edd46f5289751da35cffe74e231a9ac66",
+  "summarizer_sha256": "1193518b2e643d3653409002f5c65008f3080ea2c0cc6b8ca4fe35993c765782",
+  "python": "3.13.3",
+  "numpy": "2.2.6",
+  "pillow": "11.2.1",
+  "actual_device": "cpu",
+  "tests": {
+    "count": 10,
+    "status": "passed"
+  },
+  "new_model_inference": false,
+  "gt_samples_path_relative": "../igev-kitti-roi-study/data/samples20",
+  "commands": [
+    "verify_demo.py --output artifacts/demo_recheck_experiment/summary.json",
+    "evaluate_ground_truth.py --samples ../igev-kitti-roi-study/data/samples20 --predictions artifacts/stage_b_predictions --rois rois.json --output artifacts/stage_c_gt"
+  ],
+  "artifacts": {
+    "per_frame.csv": "9f30d582b8c30057c2df933417a78e9bb65c34e9d9e2a19394178df8affd462e",
+    "per_region.csv": "90370e12b9c780d14dfce2853e4bb3d90e9157e1b67bd9d8c7fde9a3fd7d9ba3",
+    "region_summary.json": "935a9bd0beed3324f4aafcbfedc1a749872d80bbc59d93da83ba558953c741dc",
+    "RESULTS.md": "ca2e42be37b5f5561b5ff9fd829b5de1f4d6a2ec874d2f90016c0150b3bc9e59",
+    "summary.json": "e20ebc646f2e4ba8d3f1e51301762d148c9b43989746b6bc17ccdca5cc4a04f9"
+  }
+}

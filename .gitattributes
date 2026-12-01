@@ -6,3 +6,5 @@
 *.npy -text
 *.png -text
 *.pptx -text
+# Preserve exact receipt bytes so the published artifact SHA-256 values remain valid.
+artifacts/stage_c_gt/* -text

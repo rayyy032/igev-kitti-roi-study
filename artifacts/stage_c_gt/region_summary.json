@@ -1,0 +1,59 @@
+{
+  "supports": {
+    "A": {
+      "valid_gt_pixels": 240582,
+      "invalid_predictions": 0,
+      "epe_pooled_px": 1.7589228807769428,
+      "bad3_pooled_percent": 11.28929013808182,
+      "d1_pooled_percent": 11.261856664255847,
+      "gt_coverage_of_original_box_percent": 100.0
+    },
+    "B": {
+      "valid_gt_pixels": 184593,
+      "invalid_predictions": 0,
+      "epe_pooled_px": 1.5924999430199835,
+      "bad3_pooled_percent": 10.511232820312797,
+      "d1_pooled_percent": 10.478728879209937,
+      "gt_coverage_of_original_box_percent": 76.72768536299473
+    },
+    "C": {
+      "valid_gt_pixels": 157799,
+      "invalid_predictions": 0,
+      "epe_pooled_px": 0.9779356763684993,
+      "bad3_pooled_percent": 4.015234570561284,
+      "d1_pooled_percent": 3.977211515915817,
+      "gt_coverage_of_original_box_percent": 65.59052630703876
+    },
+    "C_rejected_from_B": {
+      "valid_gt_pixels": 26794,
+      "invalid_predictions": 0,
+      "epe_pooled_px": 5.211878412578002,
+      "bad3_pooled_percent": 48.7683809808166,
+      "d1_pooled_percent": 48.7683809808166,
+      "gt_coverage_of_original_box_percent": 11.137159055955973
+    },
+    "common_ABC": {
+      "valid_gt_pixels": 157799,
+      "invalid_predictions": 0,
+      "epe_pooled_px": 0.9779356763684993,
+      "bad3_pooled_percent": 4.015234570561284,
+      "d1_pooled_percent": 3.977211515915817,
+      "gt_coverage_of_original_box_percent": 65.59052630703876
+    },
+    "original_full_box": {
+      "valid_gt_pixels": 240582,
+      "invalid_predictions": 0,
+      "epe_pooled_px": 1.7589228807769428,
+      "bad3_pooled_percent": 11.28929013808182,
+      "d1_pooled_percent": 11.261856664255847,
+      "gt_coverage_of_original_box_percent": 100.0
+    }
+  },
+  "C_rejected_pixels": {
+    "with_gt_pixels": 26794,
+    "D1_bad_pixels": 13067,
+    "D1_not_bad_pixels": 13727
+  },
+  "common_support_check": "passed for all 20 regions",
+  "interpretation": "Selection diagnostics only; unchanged pixel predictions and reduced coverage do not prove improved target depth."
+}

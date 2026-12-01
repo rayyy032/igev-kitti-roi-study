@@ -110,7 +110,8 @@ python evaluate_predictions.py --samples data/samples20 --predictions artifacts/
 2026-12-01 核对：[演示完成清单与周报口径](DEMO_STATUS.md)。阶段 A/B 原始结果保持不变。
 
 - 本轮实际运行：`verify_demo.py` 核对 5 对 + 20 对已有预测的 SHA、尺寸、有限值，并复算 20 个 ROI 的 60 行统计，结果通过。[本轮验收收据](artifacts/demo_recheck_20261201/summary.json)。这次没有重新运行神经网络。
-- 新增 `evaluate_ground_truth.py`：支持全图、原框、A/B/C、共同区域、C 剔除区域的像素误差与覆盖率；保留旧 GT<192 口径。程序已通过合成真值测试，**真实 KITTI 真值诊断待运行**。
+- `evaluate_ground_truth.py` 已在实验电脑完成 **20 帧真实 KITTI 真值诊断**：全图、原框、A/B/C、共同区域、C 剔除区域的像素误差与覆盖率均已保存；保留旧 GT<192 口径。[真实运行报告](artifacts/stage_c_gt/RESULTS.md) · [运行清单](artifacts/stage_c_gt/run_manifest.json)。没有新模型推理，10 项测试通过。
+- 本轮全图 Bad-3 **4.920495%**、本地 D1 **4.778486%**；存在 2 个非正预测，依新评价器策略，全图 EPE 为 `null`。不能用历史 EPE 替换。A/B/C 各自支持上的区域 EPE 为 **1.759 / 1.592 / 0.978 px**，同时 GT 覆盖率为 **100 / 76.73 / 65.59%**，不等同于目标深度精度改善。
 - 历史 `artifacts/script_metrics.json` 是旧脚本指标，不能当作新评价器的运行结果。完整论文指标、目标深度精度和第二模型对比尚未完成；不为演示验收额外安排这些研究任务。
 - 当前实验电脑可用 CPU 或单张 L40，实际驱动、显存与 PyTorch 环境需现场检查。历史 manifest 的 CPU 结果和历史硬件记录照原样保留。
 
@@ -133,6 +134,8 @@ python evaluate_ground_truth.py --samples data/samples20 --predictions artifacts
 ```
 
 验收文件为 `summary.json`、`per_frame.csv`、`per_region.csv`。输出目录必须为空，后续重跑使用新目录。Bad-3 是绝对误差 >3px；本地 D1 诊断要求绝对误差 >3px **且**相对误差 >5%。这不是 KITTI 官方榜单复现。各规则保留的像素不同，必须同时看覆盖率；同一预测在共同像素上的误差相同，不能解释成规则改善了模型精度。
+
+实验电脑本轮实际通过 `--samples ../igev-kitti-roi-study/data/samples20` 复用另一工作目录的数据，详情见运行清单；无需复制或上传原始数据。汇总说明可用 `python summarize_gt_run.py --run artifacts/stage_c_gt` 生成。
 
 ## 两台电脑通过 GitHub 协作
 
