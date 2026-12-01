@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "operation": "revalidate stored predictions and recompute ROI statistics",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "stages": [
+    {
+      "stage": "stage_a",
+      "pairs": 5,
+      "device_recorded": "cpu",
+      "manifest_sha256": "6a762597fb951e526f40c4d17562547bd206bd72df4fd2c304a16bdf29bb1f0f",
+      "output_hashes_shapes_finite": "passed"
+    },
+    {
+      "stage": "stage_b_predictions",
+      "pairs": 20,
+      "device_recorded": "cpu",
+      "manifest_sha256": "338db66d3133b4ead38628468b8fc588377c73216e58ae9f02448781eb67a9e4",
+      "output_hashes_shapes_finite": "passed"
+    }
+  ],
+  "regions": 20,
+  "recomputed_rule_rows": 60,
+  "ABC_range_median_px": 0.8427610397338867,
+  "ABC_range_max_px": 7.453187942504883,
+  "new_model_inference": false,
+  "new_ground_truth_evaluation": false,
+  "metric_labels": "ABC distribution differences are not target distance accuracy",
+  "verifier_sha256": "4ace076c423ce6ca16d98eb3a628db922738698396fb91bd823ce6c1642439cb",
+  "local_raw_samples_available": false,
+  "next_data_dependent_step": "evaluate_ground_truth.py on the experiment computer"
+}
